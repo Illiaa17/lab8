@@ -1,0 +1,14 @@
+# Скомпільовані класи
+out/
+*.class
+
+# Файли бази даних H2 (створюються під час запуску)
+*.mv.db
+*.trace.db
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# macOS
+.DS_Store
